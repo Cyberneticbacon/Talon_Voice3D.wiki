@@ -4,7 +4,7 @@
 - [Usage](Usage)
 <details>
   <summary>Functions</summary>
-  - [View](View)
+- [View](View)
 
 </details>
 
