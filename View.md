@@ -1,0 +1,1 @@
+The view command lets you view things.
