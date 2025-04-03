@@ -11,6 +11,7 @@
   <li><a href="Offset">Offset</a></li>
   <li><a href="Undo/Redo">Undo/Redo</a></li>
   <li><a href="Construct">Construct</a></li>
+  <li><a href="Target Selection">Target Selection</a></li>
 
 </details>
 
