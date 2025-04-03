@@ -1,5 +1,7 @@
 ### Wiki Pages
-- [Home](Home)
-- [Installation](Installation)
-- [Usage](Usage)
+- [Home]
+- [Installation]
+- [Usage]
+
+- [Functions]
 - [FAQ](FAQ)
