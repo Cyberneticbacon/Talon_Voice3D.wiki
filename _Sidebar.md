@@ -1,1 +1,5 @@
-Here is a custom side bar
+### Wiki Pages
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [FAQ](FAQ)
