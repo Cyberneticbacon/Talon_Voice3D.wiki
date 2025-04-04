@@ -1,1 +1,1 @@
-How can I learn the talon Alphabet? [Here] (https://chaosparrot.github.io/talon_practice/lessons/alphabet.html)
+How can I learn the talon Alphabet? [Here](https://chaosparrot.github.io/talon_practice/lessons/alphabet.html)
