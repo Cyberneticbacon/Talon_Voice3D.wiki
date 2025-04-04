@@ -1,0 +1,1 @@
+To run, open Fusion360. Select the add-ins tab under Utilities, go to add-ins. Select voice-3d and run. It will from then on listen for Talon.
